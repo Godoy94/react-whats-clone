@@ -8,6 +8,8 @@ Projeto de [Gustavo Godoy](https://github.com/Godoy94).
 
 [whats-clone-one.vercel.app](https://whats-clone-one.vercel.app)
 
+![Prévia do Whats Clone](docs/screenshot.png)
+
 A Vercel publica o branch `master`. Esse endereço passa a servir esta versão quando ela entra em `master`.
 
 ## Capturas
@@ -51,6 +53,8 @@ As conversas iniciais são fictícias e servem só para demonstrar a interface. 
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vite.dev/)
 - [Tailwind CSS](https://tailwindcss.com/)
+- [Vitest](https://vitest.dev/) + [Testing Library](https://testing-library.com/)
+- [Oxlint](https://oxc.rs/) e GitHub Actions CI (Node 22)
 - Publicação na [Vercel](https://vercel.com/)
 
 ## Como executar
@@ -58,8 +62,8 @@ As conversas iniciais são fictícias e servem só para demonstrar a interface. 
 É preciso ter o Node.js 22.
 
 ```bash
-git clone https://github.com/Godoy94/whatsClone.git
-cd whatsClone
+git clone https://github.com/Godoy94/react-whats-clone.git
+cd react-whats-clone
 npm install
 npm run dev
 ```
@@ -86,3 +90,10 @@ npm run preview
 ## Aviso
 
 O projeto estuda o layout do WhatsApp Web. Não é o WhatsApp e não tem ligação com a Meta. A logomarca e o papel de parede originais não são usados.
+
+## Testes e Lint
+
+```bash
+npm run lint
+npm test
+```
